@@ -503,7 +503,7 @@ function markSummary310(){return '<div class="mark-summary310"><b>自分の予�
 
 function detailedPaper(){
  const d=$('fullPaperDialog'); if(!capture409&&!d.open)d.showModal();
- $('fullPaperBody').innerHTML='<p class="note">ゲーム内の過去5走。前年参考は架空の初期生成戦績で、馬券・年間成績には加算しません。タイム・上がりはシミュレーション換算値、通過順位はレース進行25・50・75・90%時点。旧記録の未保存項目は —。追い切りは架空の調教時計・評価で、勝敗を保証しません。枠成績は保存済み実戦のみ。</p><table class="full-paper"><thead><tr><th>馬番・馬名</th><th>自分の印</th><th>単勝</th>'+Array.from({length:5},(_,i)=>'<th>'+ (i+1)+'走前</th>').join('')+'</tr></thead><tbody>'+horses.map(h=>{let runs=paperPast(h.name);return '<tr><th>'+h.n+' '+escapeHtml(h.name)+'<br><small>'+escapeHtml(kanaPaper296(h))+'</small><br><small>'+escapeHtml(priorSummary298(h.name))+'</small><br><small>'+paperExtra301(h)+'</small><br><small>'+prep302(h)+'</small></th><td>'+markSelect310(h)+'</td><td>'+h.odd.toFixed(1)+'</td>'+Array.from({length:5},(_,i)=>{let r=runs[i];if(!r)return '<td>記録なし</td>';return '<td><b class="paper-finish300 paper-finish300-'+(r.rank<=3?r.rank:'other')+'">'+(r.prior296?'前年参考・':'')+r.rank+'着</b> '+escapeHtml(r.grade||'')+'<br>'+escapeHtml(r.raceName156||'')+(r.priorDate298?' <small>'+escapeHtml(r.priorDate298)+'</small>':'')+'<br>'+escapeHtml(r.course||'')+' '+escapeHtml(r.track||'')+r.distance+'m '+escapeHtml(r.ground||'')+'<br>人気 '+(Number.isFinite(r.pop)?r.pop+'番人気':'—')+' ／ 単勝 '+(Number.isFinite(r.odds)?r.odds.toFixed(1)+'倍':'—')+'<br>時計 '+paperTime(r.time)+' ／ 上がり '+(r.last3??'—')+'<br>馬体重 '+(Number.isFinite(r.weight302)?r.weight302+'kg':'—')+' ／ 調子 '+(r.form302??'—')+'<br>通過 '+(r.passing?.join('-')||'—')+'<br>着差 '+(r.marginLabel??(r.margin==null?'—':r.margin.toFixed(1)+'秒'))+' ／ 斤量 '+(r.load??'—')+'<br>'+escapeHtml(r.jockey||'—')+'<br><small>展開：'+escapeHtml(r.events?r.events.join('・')||'特記事項なし':'—')+'</small></td>'}).join('')+'</tr>'}).join('')+'</tbody></table>';
+ $('fullPaperBody').innerHTML='<p class="note">ゲーム内の過去5走。前年参考は架空の初期生成戦績で、馬券・年間成績には加算しません。タイム・上がりはシミュレーション換算値、通過順位はレース進行25・50・75・90%時点。旧記録の未保存項目は —。追い切りは架空の調教時計・評価で、勝敗を保証しません。枠成績は保存済み実戦のみ。</p><table class="full-paper vrc55-form"><thead><tr><th>馬番・馬名</th><th>自分の印</th><th>単勝</th>'+Array.from({length:5},(_,i)=>'<th>'+ (i+1)+'走前</th>').join('')+'</tr></thead><tbody>'+horses.map(h=>{let runs=paperPast(h.name);return '<tr><th>'+h.n+' '+escapeHtml(h.name)+'<br><small>'+escapeHtml(kanaPaper296(h))+'</small><br><small>'+escapeHtml(priorSummary298(h.name))+'</small><br><small>'+paperExtra301(h)+'</small><br><small>'+prep302(h)+'</small></th><td>'+markSelect310(h)+'</td><td>'+h.odd.toFixed(1)+'</td>'+Array.from({length:5},(_,i)=>{let r=runs[i];if(!r)return '<td>記録なし</td>';return '<td><b class="paper-finish300 paper-finish300-'+(r.rank<=3?r.rank:'other')+'">'+r.rank+'着</b> '+(r.prior296?'<small class="vrc56-prior">前年参考</small> ':'')+escapeHtml(r.grade||'')+'<br>'+escapeHtml(r.raceName156||'')+(r.priorDate298?' <small>'+escapeHtml(r.priorDate298)+'</small>':'')+'<br><span class="vrc56-condition">'+escapeHtml(r.course||'')+' '+escapeHtml(r.track||'')+r.distance+'m '+escapeHtml(r.ground||'')+'</span><br>人気 '+(Number.isFinite(r.pop)?r.pop+'番人気':'—')+' ／ 単勝 '+(Number.isFinite(r.odds)?r.odds.toFixed(1)+'倍':'—')+'<br>時計 '+paperTime(r.time)+' <span class="vrc56-last3">上がり3F '+(r.last3??'—')+'</span><br>馬体重 '+(Number.isFinite(r.weight302)?r.weight302+'kg':'—')+' ／ 調子 '+(r.form302??'—')+'<br>通過 '+(r.passing?.join('-')||'—')+'<br>着差 '+(r.marginLabel??(r.margin==null?'—':r.margin.toFixed(1)+'秒'))+' ／ 斤量 '+(r.load??'—')+'<br>'+escapeHtml(r.jockey||'—')+'<br><small>展開：'+escapeHtml(r.events?r.events.join('・')||'特記事項なし':'—')+'</small></td>'}).join('')+'</tr>'}).join('')+'</tbody></table>';
 }
 
 const originalDetailed46=detailedPaper;
@@ -578,7 +578,7 @@ function pacePanel375(label){const a=paceRecords375(),k=a.filter(r=>r.pred===r.a
 
 function tickets378(){const groups=Object.entries(punditScores()).filter(([k])=>active383().includes(k)).map(([k,a])=>({name:pundits[k].name,ns:a.slice(0,3).map(x=>x.h.n)}));const votes=new Map();for(const g of groups.filter(g=>g.ns.length===3))g.ns.forEach((n,i)=>votes.set(n,(votes.get(n)||0)+3-i));const ns=[...votes.keys()].sort((a,b)=>votes.get(b)-votes.get(a)||(horses.find(h=>h.n===a)?.odd??Infinity)-(horses.find(h=>h.n===b)?.odd??Infinity)||a-b).slice(0,3);groups.push({name:'合議予想',ns});groups.push({name:'人気順',ns:[...horses].sort((a,b)=>a.odd-b.odd||a.n-b.n).slice(0,3).map(h=>h.n)});return groups.filter(g=>g.ns.length===3).map(g=>({...g,tickets:['win','place','quinella','exacta','wide','trio','trifecta'].map(type=>{const numbers=g.ns.slice(0,types[type][1]);return {type,numbers,stake:100,paid:payout({type,numbers,stake:100})}})}))}
 function results378(groups,top){return groups.map(g=>({name:g.name,ns:g.ns,pops:g.ns.map(n=>horses.find(h=>h.n===n)?.pop??null),tickets:g.tickets.map(b=>{const hit=isHit(b,top);return {type:b.type,hit,paid:hit?b.paid:0}})}))}
-function table378(records){const groups=new Map();for(const r of records)for(const g of r){if(!groups.has(g.name))groups.set(g.name,{});const a=groups.get(g.name);for(const b of g.tickets){const t=a[b.type]||={n:0,h:0,p:0};t.n++;t.h+=Number(b.hit);t.p+=b.paid;}}return '<div style="overflow:auto"><table><tr><th>予想家</th><th>馬券</th><th>検証数</th><th>的中率</th><th>回収率</th></tr>'+[...groups].map(([name,a])=>Object.entries(a).map(([k,t])=>'<tr><td>'+escapeHtml(name)+'</td><td>'+types[k][0]+'</td><td>'+t.n+'</td><td>'+ (100*t.h/t.n).toFixed(2)+'% ('+t.h+')</td><td>'+(t.p/t.n).toFixed(1)+'%</td></tr>').join('')).join('')+'</table></div>'}
+function table378(records){const groups=new Map();for(const r of records)for(const g of r){if(!groups.has(g.name))groups.set(g.name,{});const a=groups.get(g.name);for(const b of g.tickets){const t=a[b.type]||={n:0,h:0,p:0};t.n++;t.h+=Number(b.hit);t.p+=b.paid;}}const pct=(t,k)=>t?.n?(k==='hit'?100*t.h/t.n:t.p/t.n).toFixed(1)+'%':'—';const summary='<h4>本命馬の比較（◎）</h4><p>各券種100円。20戦未満は参考値。人気順・合議予想も比較対象です。</p><div style="overflow:auto"><table><tr><th>予想家</th><th>単勝戦数</th><th>単勝的中率</th><th>単勝回収率</th><th>複勝戦数</th><th>複勝的中率</th><th>複勝回収率</th></tr>'+[...groups].map(([name,a])=>'<tr><td>'+escapeHtml(name)+((a.win?.n||0)<20?'（参考）':'')+'</td><td>'+(a.win?.n||0)+'</td><td>'+pct(a.win,'hit')+'</td><td>'+pct(a.win,'roi')+'</td><td>'+(a.place?.n||0)+'</td><td>'+pct(a.place,'hit')+'</td><td>'+pct(a.place,'roi')+'</td></tr>').join('')+'</table></div>';return summary+'<details><summary>全券種の詳細成績</summary><div style="overflow:auto"><table><tr><th>予想家</th><th>馬券</th><th>検証数</th><th>的中率</th><th>回収率</th></tr>'+[...groups].map(([name,a])=>Object.entries(a).map(([k,t])=>'<tr><td>'+escapeHtml(name)+'</td><td>'+types[k][0]+'</td><td>'+t.n+'</td><td>'+ (100*t.h/t.n).toFixed(2)+'% ('+t.h+')</td><td>'+(t.p/t.n).toFixed(1)+'%</td></tr>').join('')).join('')+'</table></div></details>'}
 function consensus382(records){
  const bins=new Map(), support=new Map();let n=0;
  for(const race of records){const gs=race.filter(g=>!['人気順','合議予想'].includes(g.name)&&g.ns?.length===3),c=race.find(g=>g.name==='合議予想'),base=race.find(g=>g.name==='人気順');if(!c||!base||!gs.length)continue;n++;const count=Math.max(...gs.map(g=>gs.filter(h=>h.ns[0]===g.ns[0]).length));const a=bins.get(count)||{n:0,w:0,t:0,tri:0,paid:0,upset:0};a.n++;const ticket=(g,t)=>g.tickets.find(x=>x.type===t);a.w+=+!!ticket(c,'win')?.hit;a.t+=+!!ticket(c,'trio')?.hit;a.tri+=+!!ticket(c,'trifecta')?.hit;a.paid+=ticket(c,'trio')?.paid||0;a.upset+=+!ticket(base,'win')?.hit;bins.set(count,a);
@@ -1250,11 +1250,11 @@ function punditScores(){
  const c=condition46(h); const avg=last.length?last.reduce((a,b)=>a+b,0)/last.length:8.5;
  const winRate=ground&&ground.starts?ground.wins/ground.starts:0;
  let score=0,reasons=[];
- if(key==="ability"){score=h.publicPower*.65+h.apt*.25+h.form*.1;reasons=[`公開評価 ${Math.round(h.publicPower)}`,`距離適性 ${Math.round(h.apt)}`,`調子 ${Math.round(h.form)}`];}
- if(key==="pace"){const fit=(expectedPace44()-.48)*(['差し','追込'].includes(h.style)?12:-10)-Math.max(0,90-h.stamina)*(.10+.42*clamp((raceDistance-1200)/2000,0,1));const surprise=Math.min(10,Math.max(0,h.pop-5)*1.5);score=h.publicPower*.53+h.apt*.20+fit+surprise+(surface!=="良"?(h.mud-80)*.13:0);reasons=[expectedPace44()>.62?"ハイペース予想":expectedPace44()<.35?"スローペース予想":"平均ペース予想",`脚質：${h.style}`,h.pop>=8?`${h.pop}番人気の穴候補`:"人気とのバランスを評価"];}
- if(key==="data"){score=h.publicPower*.34+h.apt*.13+(last.length?(18-avg*2.3):0)+winRate*5+[c.course,c.distance,c.ground,c.rider].reduce((v,t)=>v+(t.p+1)/(t.n+4)*Math.min(t.n,5)*1.5,0);reasons=[last.length?`直近${last.length}走の平均 ${avg.toFixed(1)}着`:"実戦データ不足",ground?`${surface}馬場 ${ground.starts}戦${ground.wins}勝`:"同馬場の実績なし",`競馬場 ${stat46(c.course)}`,`距離 ${stat46(c.distance)}`,`騎手 ${stat46(c.rider)}`];}
+ if(key==="ability"){score=h.publicPower*.60+h.apt*.25+h.form*.10+(last.length?Math.max(-4,Math.min(5,(8-avg)*.8))*last.length/5:0);reasons=[`公開評価 ${Math.round(h.publicPower)}`,`距離適性 ${Math.round(h.apt)}`,`調子 ${Math.round(h.form)}`,last.length?`近${last.length}走平均 ${avg.toFixed(1)}着`:"近走記録なし"];}
+ if(key==="pace"){const value=Math.max(0,Math.min(12,(h.publicPower-75)*.35+(h.apt-75)*.25+Math.max(0,h.pop-5)*.7));const evidence=last.length?Math.max(-6,Math.min(6,(8-avg)*1.2)):0;score=h.publicPower*.48+h.apt*.30+h.form*.12+value+evidence;reasons=[`${h.pop}番人気・単勝${h.odd.toFixed(1)}倍`,`公開評価 ${Math.round(h.publicPower)}／距離適性 ${Math.round(h.apt)}`,last.length?`近${last.length}走平均 ${avg.toFixed(1)}着`:"近走記録なし",`穴候補加点 ${value.toFixed(1)}（簡易評価）`];}
+ if(key==="data"){score=h.publicPower*.34+h.apt*.13+(last.length?(18-avg*2.3):0)+(ground&&ground.starts?ground.wins/(ground.starts+4):0)*5+[c.course,c.distance,c.ground,c.rider].reduce((v,t)=>v+(t.p+1)/(t.n+4)*Math.min(t.n,5)*1.5,0);reasons=[last.length?`直近${last.length}走の平均 ${avg.toFixed(1)}着`:"実戦データ不足",ground?`${surface}馬場 ${ground.starts}戦${ground.wins}勝`:"同馬場の実績なし",`競馬場 ${stat46(c.course)}`,`距離 ${stat46(c.distance)}`,`騎手 ${stat46(c.rider)}`];}
  const rate383=t=>(t.p+1)/(t.n+4), base383=h.publicPower*.45+h.apt*.2;
- if(key==='tactical'){const p=expectedPace44(),fit=(p-.48)*(['差し','追込'].includes(h.style)?22:-22);score=base383+fit+(h.style==='逃げ'?(1-h.n/horses.length)*3:0);reasons=['脚質 '+h.style,'想定ペース '+paceLabel375(p),'馬番 '+h.n];}
+ if(key==='tactical'){const p=expectedPace44(),fit=(p-.48)*(['差し','追込'].includes(h.style)?22:-22);const contest=h.style==='逃げ'?Math.max(0,front-1)*2:0;score=base383+fit+(h.style==='逃げ'?(1-h.n/horses.length)*3:0)-contest;reasons=['脚質 '+h.style,'想定ペース '+paceLabel375(p),'馬番 '+h.n,'逃げ馬 '+front+'頭'];}
  if(key==='blood'){score=h.apt*.65+h.publicPower*.25+(surface==='良'?0:h.mud*.1);reasons=['距離適性 '+Math.round(h.apt),'道悪適性 '+h.mud,'血統データ未整備のため適性で代用'];}
  if(key==='form'){score=base383+h.form*.35+(18-avg*2);reasons=['調子 '+Math.round(h.form),'近走平均 '+avg.toFixed(1)+'着'];}
  if(key==='rider'){score=base383+(h.jockeySkill||80)*.35+rate383(c.rider)*12;reasons=['騎手 '+h.jockey,'騎手との成績 '+stat46(c.rider)];}
@@ -1463,12 +1463,25 @@ function liveCall(live,phase){
  const remaining=Math.max(0,Math.ceil(raceDistance*(1-a.progress)/100)*100);
  const ranks=live.map(p=>p.n), gains=prev?live.map((p,i)=>({p,i,gain:prev.ranks.indexOf(p.n)<0?0:prev.ranks.indexOf(p.n)-i})):[];
  const advance=gains.filter(x=>x.gain>=3&&x.i<8).sort((x,y)=>y.gain-x.gain)[0];
- callPrevious141={lead:a.n,ranks,gap,held:prev?.lead===a.n?(prev.held||0)+1:1};
+ const distances=Object.fromEntries(live.map(p=>[p.n,Math.max(0,(a.progress-p.progress)*raceDistance)]));
+ callPrevious141={lead:a.n,ranks,gap,distances,held:prev?.lead===a.n?(prev.held||0)+1:1};
  const once=(key,line)=>{if(callSeen449.has(key))return '';callSeen449.add(key);return line};
  if(phase>=1)return name(order[0])+'、先着！ 着順の確定をお待ちください。';
  if(!prev||phase<.08)return `スタート！ ${first}が先頭、${second}が続きます。`;
  if(prev.lead!==a.n)return `${first}が先頭に替わった！ ${second}が追う！`;
- if(b&&phase>.83&&gap<3)return `残り約${remaining}m！ ${first}と${second}、接戦です！`;
+ const selected=new Set();for(const ticket of bets){if(ticket.type==='frame'){for(const h of horses)if(ticket.numbers.includes(frame(h.n)))selected.add(h.n)}else for(const n of ticket.numbers)selected.add(n)}
+ const backed=gains.filter(x=>selected.has(x.p.n)&&x.i>0&&x.i<8&&x.gain>=2).sort((x,y)=>y.gain-x.gain||x.i-y.i)[0];
+ if(backed&&phase>=.55){const msg=once('backed:'+backed.p.n+':'+(phase>=.83?'late':'mid'),`購入馬の${name(backed.p.n)}が${backed.gain}つ順位を上げ、現在${backed.i+1}番手！ 先頭は${first}！`);if(msg)return msg;}
+ if(b&&phase>=.83&&selected.has(b.n)&&gap<8&&prev.distances?.[b.n]-gap>2){const msg=once('backedClose:'+b.n,`購入馬の${second}が先頭の${first}に迫る！ 差は約${Math.round(gap)}m！`);if(msg)return msg;}
+ if(b&&phase>.83){
+  const finalZone=raceDistance*(1-a.progress)<=200;
+  const closing=prev.ranks[1]===b.n&&prev.gap-gap>2;
+  const band=gap<1?'neck':gap<3?'close':gap>=12?'clear':closing?'closing':'steady';
+  const leadStyle=horse(a.n)?.style;
+  const phrase=band==='neck'?`${first}と${second}、ほとんど差がない！`:band==='close'?`${first}と${second}の接戦！`:band==='clear'?`${first}が約${Math.round(gap)}mのリード！`:band==='closing'?`${second}が差を詰める！ ${first}は粘れるか！`:leadStyle==='逃げ'?`${first}が先頭を守る！ ${second}が追う！`:`${first}が先頭、${second}が追走！`;
+  const msg=once('finish63:'+a.n+':'+b.n+':'+band+':'+finalZone,`残り約${remaining}m！ ${phrase}`);
+  if(msg)return msg;
+ }
  let line='';
  if(b&&gap<8&&phase>.4&&callRivals449.has(JSON.stringify([first,second].sort())))line=once('rival:'+first+second,`${first}と${second}、過去にも上位を争った両馬が競り合う！`);
  if(line)return line;
@@ -1487,7 +1500,20 @@ function liveCall(live,phase){
  if(phase<.72)return `中盤、${first}がレースを引っ張ります。${second}が続く。`;
  return `勝負どころ！ ${first}が先頭、${second}が追走！`;
 }
-function finishCall449(){const h=horses.find(h=>h.n===order[0]);if(!h)return 'ゴールイン！';let streak=1;for(const r of horseArchive){if(r.prior296)continue;const old=r.runners?.find(x=>x.name===h.name);if(!old)continue;if(old.rank!==1)break;streak++;}return h.name+'！ ゴールイン！'+(streak>=3?' これで'+streak+'連勝！':'')+(raceGrade==='GI'?' GⅠ制覇！':'');}
+function finishCall449(){
+ const h=horses.find(h=>h.n===order[0]);if(!h)return 'ゴールイン！';
+ const second=horses.find(h=>h.n===order[1]),gap=finishDistances[1]-finishDistances[0];
+ if(second&&Number.isFinite(gap)&&gap>=0&&gap<.65)return h.name+'と'+second.name+'、僅差でゴール！ 着順確定を待ちましょう。';
+ const early=highlights143.find(x=>x.t===.25)?.ranks,late=highlights143.find(x=>x.t===.9)?.ranks;
+ const selected=bets.some(b=>b.type==='frame'?b.numbers.includes(frame(h.n)):b.numbers.includes(h.n));
+ let line=h.name+'！ ゴールイン！';
+ if(gap>=12)line=h.name+'、後続を大きく引き離してゴールイン！';
+ else if(late&&late.indexOf(h.n)>0)line=h.name+'、最後に先頭を奪ってゴールイン！';
+ else if(early?.[0]===h.n&&late?.[0]===h.n)line=h.name+'、先頭を守ってゴールイン！';
+ if(selected)line+=' 購入対象馬が先着！';
+ let streak=1;for(const r of horseArchive){if(r.prior296)continue;const old=r.runners?.find(x=>x.name===h.name);if(!old)continue;if(old.rank!==1)break;streak++;}
+ return line+(streak>=3?' これで'+streak+'連勝！':'')+(raceGrade==='GI'?' GⅠ制覇！':'');
+}
 const voiceEngine=window.speechSynthesis;
 let voicePrefs={enabled:true,volume:.85,rate:1.15,uri:''};
 try{Object.assign(voicePrefs,JSON.parse(localStorage.getItem('vrc35voice')||'{}'))}catch(e){}
@@ -1817,7 +1843,7 @@ function seedPrevious296(){
 }
 function priorSummary298(name){const runs=horseArchive.filter(r=>r.prior296).flatMap(r=>r.runners.filter(h=>h.name===name));return runs.length?'前年 '+runs.length+'戦'+runs.filter(r=>r.rank===1).length+'勝／3着内 '+runs.filter(r=>r.rank<=3).length+'回':'前年参考戦績なし';}
 function kanaPaper296(h){const runs=paperPast(h.name),same=runs.filter(r=>r.track===raceSurface&&r.distance===raceDistance),top=runs.filter(r=>r.rank<=3).length;let msg=[];if(!runs.length)return 'まだ参考戦績がありません。今回の条件と脚質を確認しましょう。';if(same.length)msg.push('同じ距離・馬場種別で'+same.length+'戦、3着以内'+same.filter(r=>r.rank<=3).length+'回。');if(runs.length>=3&&runs.slice(0,3).every(r=>r.rank===1))msg.push('直近3走は連勝中ですね。');else if(top>=3)msg.push('近走は上位に入ることが多いですね。');else if(runs[0].rank>=8)msg.push('前走は下位でしたが、条件の違いにも注目しましょう。');if(raceDistance<h.minD||raceDistance>h.maxD)msg.push('今回は適距離の範囲外です。');const prev=runs[0];if(prev.track!==raceSurface)msg.push('今回は芝・ダートの条件が変わります。');else if(Math.abs(prev.distance-raceDistance)>=400)msg.push('前走から'+(raceDistance>prev.distance?'距離延長':'距離短縮')+'。適性を確認したいですね。');const wet=runs.filter(r=>r.ground===surface&&r.track===raceSurface);if(surface!=='良'&&wet.length>=2)msg.push('今回と同じ馬場状態では'+wet.length+'戦中'+wet.filter(r=>r.rank<=3).length+'回が3着以内です。');if(prev.passing?.length===4){const gain=prev.passing[0]-prev.rank;if(gain>=4)msg.push('前走は序盤から'+gain+'つ順位を上げました。展開にも注目ですね。');else if(gain<=-4)msg.push('前走は序盤より着順を落としています。ペースや距離を確認しましょう。');}if(Number.isFinite(prev.pop)){if(prev.pop-prev.rank>=4)msg.push('前走は'+prev.pop+'番人気で'+prev.rank+'着。人気以上の走りでしたね。');else if(prev.rank-prev.pop>=4)msg.push('前走は人気を下回る着順。今回の条件と比較しましょう。');}const a=paperStats301(h);if(a.pair.length>=2){const p=a.pair.filter(r=>r.rank<=3).length;msg.push('今回の騎手とのコンビは'+a.pair.length+'戦中'+p+'回が3着以内。少ない戦績は参考程度に。');}if(a.gap!==null&&a.gap>=12)msg.push('前走から間隔が空いています。仕上がりにも注目ですね。');else if(a.gap===1)msg.push('前走から1開催週。疲労の有無も気になりますね。');if(a.graded.some(r=>r.rank===1))msg.push('前年の参考重賞で勝利実績があります。');if(h.work302?.grade==='A')msg.push('追い切り評価はA。仕上がりの参考になりますね。');else if(h.work302?.grade==='C')msg.push('追い切り評価はC。過去実績と合わせて判断しましょう。');if(h.weightDiff!=null&&Math.abs(h.weightDiff)>=10)msg.push('馬体重が前走から大きく変化。増減だけで良否は判断できません。');if(!msg.length)msg.push('近走だけで判断せず、今回の条件も比較しましょう。');return msg.join(' ');}
-function kanaOverview296(){const front=horses.filter(h=>h.style==='逃げ').length;const hole=horses.filter(h=>h.pop>=6&&paperPast(h.name).filter(r=>r.rank<=3).length>=2).sort((a,b)=>b.pop-a.pop)[0];return `<div class="note"><b>かなの展開分析</b><br>${front>=3?'逃げ馬が多く、先行争いに注目ですね。':front===0?'逃げ馬が不在。誰が先頭に立つか注目ですね。':'逃げ馬は'+front+'頭。隊列とペースに注目しましょう。'}<br><b>注目の穴馬：</b>${hole?escapeHtml(hole.name)+'（'+hole.pop+'番人気）。近5走に複数の好走があります。':'近走実績からの候補なし。'}</div>`;}
+function kanaOverview296(){const front=horses.filter(h=>h.style==='逃げ').length;const hole=horses.filter(h=>h.pop>=6&&paperPast(h.name).filter(r=>r.rank<=3).length>=2).sort((a,b)=>b.pop-a.pop)[0];const scores=punditScores();const picks=["ability","pace","data","tactical"].map(k=>({name:pundits[k].name,pick:scores[k]?.[0]})).filter(x=>x.pick);const names=new Set(picks.map(x=>x.pick.h.name));const fav=horses.find(h=>h.pop===1);const detail=fav?`<br><b>1番人気の確認：</b>${escapeHtml(fav.name)}。${escapeHtml(kanaPaper296(fav))}`:"";const opinions=picks.map(x=>escapeHtml(x.name)+"：◎ "+escapeHtml(x.pick.h.name)+"（"+escapeHtml(x.pick.reasons[0]||"評価上位")+"）").join("<br>");return `<div class="note"><b>かなの展開分析</b><br>${front>=3?'逃げ馬が多く、先行争いに注目ですね。':front===0?'逃げ馬が不在。誰が先頭に立つか注目ですね。':'逃げ馬は'+front+'頭。隊列とペースに注目しましょう。'}<br><b>注目の穴馬：</b>${hole?escapeHtml(hole.name)+'（'+hole.pop+'番人気）。近5走に複数の好走があります。':'近走実績からの候補なし。'}${detail}<br><b>4記者の本命：</b><br>${opinions}<br>${picks.length===4&&names.size===1?"全員の本命が一致しています。ただし勝利を保証するものではありません。":"評価基準によって本命が分かれる場合があります。各記者の根拠を比較しましょう。"}<br><b>購入前の確認：</b>距離適性、近走の内容、想定ペース、オッズを見比べましょう。前年参考戦績は架空の初期データです。</div>`;}
 
 function archiveHorseRace(r){horseArchive.unshift({id:r.id,year156:r.year156,week301:r.week301,raceName156:r.raceName156,grade:r.grade,course:r.course,track:r.track,distance:r.distance,ground:r.ground,reporters312:r.reporters312,review313:r.review313,newspaper316:r.newspaper316,runners:r.runners.map(h=>({...h}))});try{localStorage.setItem('vrc29archive',JSON.stringify(horseArchive))}catch{alert('競走馬詳細記録の保存容量を超えました')}}
 function saveHorseDB(){localStorage.setItem('vrc29roster',JSON.stringify(roster));localStorage.setItem('vrc03horseHistory',JSON.stringify(horseHistory));localStorage.setItem('vrc29archive',JSON.stringify(horseArchive));localStorage.setItem(RACE_LOG_KEY,JSON.stringify(raceLog));document.querySelector('header small').textContent='コンパクト画面・馬券予想シミュレーター ／ 登録馬 '+roster.length+'頭'}
@@ -3680,4 +3706,53 @@ if(!Array.isArray(state.readNormal)){state.readNormal=[...new Set([...Object.val
 if(!Number.isInteger(state.run)){state.run=0;state.issues=Object.fromEntries(Object.entries(state.issues).map(([k,v])=>['0:'+k,v]));}
 const newButton=document.getElementById('vrcNew');if(newButton){const oldNew=newButton.onclick;newButton.onclick=function(){const originalConfirm=window.confirm;let accepted=false;window.confirm=function(...args){const result=originalConfirm.apply(this,args);if(result&&!accepted){accepted=true;state.run++;state.issues={};save();}return result;};try{return oldNew.apply(this,arguments)}finally{window.confirm=originalConfirm;}};}
 function panel(){const body=document.getElementById('fullPaperBody');if(!body)return;body.querySelector('.kanaColumn49')?.remove();const wrap=body.querySelector('.n513wrap');if(!wrap)return;const issue=(state.run||0)+':'+String(season.year)+':'+String(season.index);let entry=state.issues[issue];if(!entry){entry={normal:nextNormal(),special:state.pending.splice(0)};state.issues[issue]=entry;for(const p of entry.special)state.seen[p.k]=true;save();}else if(state.pending.length){entry.special.push(...state.pending.splice(0));for(const p of entry.special)state.seen[p.k]=true;save();}const page=document.createElement('section');page.className='n513mono kanaColumn49';const add=(tag,t,parent=page)=>{const e=document.createElement(tag);e.textContent=t;parent.append(e);return e};add('h2','かなのひとりごと');for(const p of entry.special){const x=messages.find(a=>a.id===p.id);if(!x)continue;const a=add('article','');add('h3','特別号・'+x.event+' — '+x.title,a);add('p',x.body,a);add('p','かな',a);}const x=columns[entry.normal];if(x){const a=add('article','');add('h3','第'+x.id+'話　'+x.title,a);const img=add('img','',a);img.src=art[x.illustration];img.alt='かなの挿絵';add('p',x.body,a);add('p','かな',a);}wrap.append(page);}
-const original=detailedPaper;detailedPaper=function(){const r=original.apply(this,arguments);try{if(!capture409)panel()}catch(e){console.warn('かなのコラム',e)}return r};})();</script></body></html>
+const original=detailedPaper;detailedPaper=function(){const r=original.apply(this,arguments);try{if(!capture409)panel()}catch(e){console.warn('かなのコラム',e)}return r};})();</script><style id="vrc55-form-style">
+@media screen and (min-width: 1200px){
+.full-paper.vrc55-form{width:100%;table-layout:fixed;min-width:1050px;}
+.full-paper.vrc55-form th:first-child{width:30%;box-sizing:border-box;overflow-wrap:anywhere;}
+.full-paper.vrc55-form thead th:nth-child(2){width:7%;box-sizing:border-box;}
+.full-paper.vrc55-form thead th:nth-child(3){width:5%;box-sizing:border-box;}
+.full-paper.vrc55-form td{overflow-wrap:anywhere;white-space:normal;}
+.full-paper.vrc55-form select{max-width:100%;min-width:0;}
+.full-paper.vrc55-form tbody th{font-size:16px!important;}
+.full-paper.vrc55-form tbody th small{font-size:13px!important;font-weight:normal;}
+}
+</style><style id="vrc56-form-style">
+@media screen and (min-width:1200px){
+.full-paper.vrc55-form .paper-finish300{font-size:1.25em;font-weight:800;line-height:1.3;}
+.full-paper.vrc55-form .vrc56-prior{display:inline-block;font-size:.8em;font-weight:normal;}
+.full-paper.vrc55-form .vrc56-condition,.full-paper.vrc55-form .vrc56-last3{display:block;font-weight:700;line-height:1.45;}
+.full-paper.vrc55-form td{vertical-align:top;line-height:1.45;}
+}
+</style><style id="vrc57-mobile-form">
+@media screen and (max-width:1000px) and (pointer:coarse), screen and (max-width:700px){
+#fullPaperBody .full-paper.vrc55-form{width:max-content;min-width:100%;table-layout:auto;border-collapse:separate;border-spacing:0;}
+#fullPaperBody .full-paper.vrc55-form th,#fullPaperBody .full-paper.vrc55-form td{box-sizing:border-box;white-space:normal;overflow-wrap:anywhere;vertical-align:top;line-height:1.5!important;padding:6px!important;}
+#fullPaperBody .full-paper.vrc55-form tr > :first-child{position:sticky;left:0;z-index:2;width:112px;min-width:112px;max-width:112px;background:#fffdf7!important;color:#222!important;box-shadow:2px 0 3px #0002;}
+#fullPaperBody .full-paper.vrc55-form thead tr > :first-child{z-index:3;}
+#fullPaperBody .full-paper.vrc55-form tr > :nth-child(2),#fullPaperBody .full-paper.vrc55-form tr > :nth-child(3){width:60px;min-width:60px;max-width:60px;}
+#fullPaperBody .full-paper.vrc55-form tr > :nth-child(n+4){width:150px;min-width:150px;max-width:150px;}
+#fullPaperBody .full-paper.vrc55-form select{max-width:100%;min-width:0;}
+#fullPaperBody .full-paper.vrc55-form .paper-finish300{font-weight:800;font-size:1.15em;}
+}
+</style>
+<style id="vrc65-form-layout">
+@media screen and (min-width: 1001px){
+.reader482 table.full-paper.vrc55-form,#fullPaperBody table.full-paper.vrc55-form{width:100%!important;min-width:0!important;max-width:100%!important;table-layout:fixed!important;box-sizing:border-box;}
+.reader482 table.vrc55-form tr > *,#fullPaperBody table.vrc55-form tr > *{min-width:0!important;max-width:none!important;white-space:normal!important;overflow-wrap:anywhere!important;box-sizing:border-box;vertical-align:top;}
+.reader482 table.vrc55-form tr > :nth-child(1),#fullPaperBody table.vrc55-form tr > :nth-child(1){width:30%!important;}
+.reader482 table.vrc55-form tr > :nth-child(2),#fullPaperBody table.vrc55-form tr > :nth-child(2){width:7%!important;}
+.reader482 table.vrc55-form tr > :nth-child(3),#fullPaperBody table.vrc55-form tr > :nth-child(3){width:5%!important;}
+.reader482 table.vrc55-form tr > :nth-child(n+4),#fullPaperBody table.vrc55-form tr > :nth-child(n+4){width:11.6%!important;}
+.reader482 table.vrc55-form tbody th:first-child{font-size:16px!important;}
+.reader482 table.vrc55-form tbody th:first-child small{font-size:13px!important;}
+}
+@media screen and (max-width:700px),screen and (max-width:1000px) and (pointer:coarse){
+.reader482 table.full-paper.vrc55-form{width:982px!important;min-width:982px!important;table-layout:fixed!important;border-collapse:separate;border-spacing:0;}
+.reader482 table.vrc55-form tr > *{box-sizing:border-box;white-space:normal!important;overflow-wrap:anywhere!important;vertical-align:top;padding:6px!important;}
+.reader482 table.vrc55-form tr > :first-child{position:sticky;left:0;z-index:2;width:112px!important;min-width:112px!important;max-width:112px!important;background:#fffdf7!important;box-shadow:2px 0 3px #0002;}
+.reader482 table.vrc55-form tr > :nth-child(2),.reader482 table.vrc55-form tr > :nth-child(3){width:60px!important;min-width:60px!important;max-width:60px!important;}
+.reader482 table.vrc55-form tr > :nth-child(n+4){width:150px!important;min-width:150px!important;max-width:150px!important;}
+}
+</style>
+</body></html>
