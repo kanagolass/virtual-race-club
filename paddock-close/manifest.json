@@ -1,0 +1,478 @@
+{
+  "ask01": {
+    "voice": 2,
+    "text": "かなさん、今日のパドックで気になった馬は？",
+    "group": "ask",
+    "bytes": 14876,
+    "sha256": "76a5577b93816937f63f1a2f5b107b987a2cbec6dcd28ba7e2a0847c68db87f2"
+  },
+  "ask02": {
+    "voice": 2,
+    "text": "ここまで見てきた中で、かなさんが良く見えた馬をお願いします。",
+    "group": "ask",
+    "bytes": 20876,
+    "sha256": "54115b4b82905dc861e5101216b062c0a8ddbc3e0bc50fabbc620a9fa499be12"
+  },
+  "ask03": {
+    "voice": 2,
+    "text": "かなさん、パドックで目に留まった馬を教えていただけますか？",
+    "group": "ask",
+    "bytes": 20996,
+    "sha256": "8a324cee2c9792792c0479a5707de848c7d39a7b2e193ffb80f81c5deddc54b3"
+  },
+  "ask04": {
+    "voice": 2,
+    "text": "パドックの最後に、かなさんが挙げる馬を聞きましょう。",
+    "group": "ask",
+    "bytes": 16916,
+    "sha256": "68c633824c1ff4219449d6d3064aed19035ee9e5790f03fee515350ee00121b2"
+  },
+  "repeat01": {
+    "voice": 2,
+    "text": "かなさんが挙げた馬を、馬番でお伝えします。",
+    "group": "repeat",
+    "bytes": 16076,
+    "sha256": "8368eddb725f43661c895950388108a1d456bee1884b463dd9de06c19b2cda03"
+  },
+  "repeat02": {
+    "voice": 2,
+    "text": "気になった馬を、番号で振り返ります。",
+    "group": "repeat",
+    "bytes": 14156,
+    "sha256": "7b443543cbe99c6b45245f424840a684b64479c09b099e53066aa2462c940011"
+  },
+  "repeat03": {
+    "voice": 2,
+    "text": "最後に、今の馬番をもう一度お伝えします。",
+    "group": "repeat",
+    "bytes": 16436,
+    "sha256": "43ea71cf6cbc7d40b0207582292191a985712b9e88de33dde3d41954ed05977d"
+  },
+  "repeat04": {
+    "voice": 2,
+    "text": "今のお話に出た馬番はこちらです。",
+    "group": "repeat",
+    "bytes": 12476,
+    "sha256": "ac42b0cc7b540a52cd3acb1184709cbed3281dd4054130f89288dc2702e9927a"
+  },
+  "finish01": {
+    "voice": 2,
+    "text": "以上、パドックからお伝えしました。",
+    "group": "finish",
+    "bytes": 13316,
+    "sha256": "aac09a51dc08ef42bf293211e36c5ed599964a025302a00fdc9c2576765f97c2"
+  },
+  "finish02": {
+    "voice": 2,
+    "text": "パドックのご案内はここまでです。",
+    "group": "finish",
+    "bytes": 10916,
+    "sha256": "672106ace6aae3ff5d401b3c4bc3936f0c086a51e023bf9a6a4ba160f640eab8"
+  },
+  "finish03": {
+    "voice": 2,
+    "text": "これでパドックのまとめを終わります。",
+    "group": "finish",
+    "bytes": 10676,
+    "sha256": "8141a3914a630e2111fe4c916a4c520b3ba777e55dd626311b958f2c01c374f2"
+  },
+  "finish04": {
+    "voice": 2,
+    "text": "かなさん、ありがとうございました。パドックからは以上です。",
+    "group": "finish",
+    "bytes": 20156,
+    "sha256": "6540f7da2f5bceaf62c499f2e919ed2f70679aeedf0e62cc651621707a09122e"
+  },
+  "good01": {
+    "voice": 107,
+    "text": "気配の評価が良く、ここは好材料です。",
+    "group": "good",
+    "bytes": 18236,
+    "sha256": "86e3e3b0088abecf04720e0381031d86c9ff46f7f361ad44382e7d1526b096cb"
+  },
+  "good02": {
+    "voice": 107,
+    "text": "評価は好気配でした。気持ちの面を買いたくなりますね。",
+    "group": "good",
+    "bytes": 22556,
+    "sha256": "46de04c45700a47ae84548c497a61646f534ea113ed392f3358b860ca7c19697"
+  },
+  "good03": {
+    "voice": 107,
+    "text": "好気配と出ています。私はこの点を拾っておきます。",
+    "group": "good",
+    "bytes": 22316,
+    "sha256": "ba25ac4f8d7c7eacd61155d74ad24412fbbe210a74f368ab7cbb156f1df9b590"
+  },
+  "good04": {
+    "voice": 107,
+    "text": "目を引いたのは今日の好気配です。",
+    "group": "good",
+    "bytes": 13196,
+    "sha256": "12134cc01a0e61ebd158c9ae005b98cd8803befb5c0076cd1367472887b5cfb1"
+  },
+  "settled01": {
+    "voice": 107,
+    "text": "気配に落ち着きがあったのが、良く見えました。",
+    "group": "settled",
+    "bytes": 17396,
+    "sha256": "306c546928c51892f0ac9250e4007692ca8f21723bd38784b71c11d9924505b2"
+  },
+  "settled02": {
+    "voice": 107,
+    "text": "落ち着きの評価を、今日の材料として挙げます。",
+    "group": "settled",
+    "bytes": 18836,
+    "sha256": "d30caec3f014271721106699879d6e5ac62becc00cbbc4e747198772dc2ca678"
+  },
+  "settled03": {
+    "voice": 107,
+    "text": "静かな気配です。私はこういう落ち着きを見逃したくありません。",
+    "group": "settled",
+    "bytes": 26156,
+    "sha256": "339e5ac789c2e66a3f481ae2ff10d673cca59d2eee0ef076d65c15204f5104c0"
+  },
+  "settled04": {
+    "voice": 107,
+    "text": "気配の欄は落ち着き。そこが良かった一頭です。",
+    "group": "settled",
+    "bytes": 19436,
+    "sha256": "072c19a0012c0abb56c55f77ab6c27fd42e774cd4a83415a1e20c4626bf76631"
+  },
+  "work01": {
+    "voice": 107,
+    "text": "追い切りがエー評価でした。稽古の点で名前を残します。",
+    "group": "work",
+    "bytes": 22556,
+    "sha256": "208b75db61bf22eaea746c48c6da42b989e09a190df0f58d75fd81819a83b9e1"
+  },
+  "work02": {
+    "voice": 107,
+    "text": "追い切りの評価はエーです。この項目を素直に取ります。",
+    "group": "work",
+    "bytes": 22196,
+    "sha256": "2de0d3c495e3b0ea3707c6e8a3ffdec1e5ec8af0b3f4774c96a4fbe805a8f518"
+  },
+  "work03": {
+    "voice": 107,
+    "text": "稽古欄にエーが付いています。今日はそこを拾いました。",
+    "group": "work",
+    "bytes": 21116,
+    "sha256": "2c0167a9817983c56c5c29df32c5e233d33a76d17de4305ffa8d188dd157f932"
+  },
+  "work04": {
+    "voice": 107,
+    "text": "追い切りはエー。発走前の材料として一つプラスです。",
+    "group": "work",
+    "bytes": 22676,
+    "sha256": "df3157b079636f8e5df135d6aedf7022c2dc3e14b2322474b74e3a47585162ad"
+  },
+  "bothGood01": {
+    "voice": 107,
+    "text": "好気配に加え、追い切りもエー評価でした。",
+    "group": "bothGood",
+    "bytes": 18476,
+    "sha256": "38492fb1572c894613c05c32f240a16708e961b1b6941f156e4e1f3081e4a74d"
+  },
+  "bothGood02": {
+    "voice": 107,
+    "text": "気配は好評価で、稽古もエー。別々の材料が二つあります。",
+    "group": "bothGood",
+    "bytes": 29396,
+    "sha256": "3f64a037a7626efbee0e4a8efb97f4dac6079f238baeaf44501da926fb96c05a"
+  },
+  "bothGood03": {
+    "voice": 107,
+    "text": "追い切りはエー、気配も良かった一頭です。",
+    "group": "bothGood",
+    "bytes": 17756,
+    "sha256": "3bc73b552a1b222b382df7a816d353779b5c26fbf64f6bb2aa1fc06b42851bba"
+  },
+  "bothGood04": {
+    "voice": 107,
+    "text": "稽古のエーと今日の好気配を、どちらも買いたいですね。",
+    "group": "bothGood",
+    "bytes": 21356,
+    "sha256": "93e6620e5795db8e31a9149c534fd2e5883093e35e1345c8b4f4cdf54b802a47"
+  },
+  "bothSettled01": {
+    "voice": 107,
+    "text": "気配に落ち着きがあり、追い切りもエー評価です。",
+    "group": "bothSettled",
+    "bytes": 18836,
+    "sha256": "9dd00c3f8afcb4eabbe44fba7490a904f1f6627b073c7d4a3aa6e1123e04df76"
+  },
+  "bothSettled02": {
+    "voice": 107,
+    "text": "稽古がエーで、気配も落ち着いていました。",
+    "group": "bothSettled",
+    "bytes": 17036,
+    "sha256": "2c3f11e471ead40a3404c204ca37ad6f4a5633551266ac92eee8f8c75f578135"
+  },
+  "bothSettled03": {
+    "voice": 107,
+    "text": "落ち着きの評価に加えて、追い切りのエーも確認しました。",
+    "group": "bothSettled",
+    "bytes": 22316,
+    "sha256": "56df03a5754f058d9d7cd525d369e35b24343596e6f7f5712d425dbf1ab77ca0"
+  },
+  "bothSettled04": {
+    "voice": 107,
+    "text": "気配欄の落ち着きと、調教欄のエーが揃いました。",
+    "group": "bothSettled",
+    "bytes": 20876,
+    "sha256": "ef438cbfd4e2014ab890448a454df87d69a011e74ee7d19cd5202d82225b9632"
+  },
+  "knum01": {
+    "voice": 107,
+    "text": "1番です。",
+    "group": "knum",
+    "bytes": 5636,
+    "sha256": "793de47bacb650c76ebee7c6daaca123e959a80606ececfcd7a0269da9f35a7b"
+  },
+  "mnum01": {
+    "voice": 2,
+    "text": "1番。",
+    "group": "mnum",
+    "bytes": 3836,
+    "sha256": "2e58c430c6052346e6fa473b922c83b8b5c98f6f3af8e920297742978dbecb6b"
+  },
+  "knum02": {
+    "voice": 107,
+    "text": "2番です。",
+    "group": "knum",
+    "bytes": 5156,
+    "sha256": "e38375034a42bfcf36ed8939bb90cac3415f403c0d85050b9366f17266adb244"
+  },
+  "mnum02": {
+    "voice": 2,
+    "text": "2番。",
+    "group": "mnum",
+    "bytes": 3236,
+    "sha256": "b65b696ae31a706307b359ab4bd575daa0958722cfb9d8689a8253064d263e69"
+  },
+  "knum03": {
+    "voice": 107,
+    "text": "3番です。",
+    "group": "knum",
+    "bytes": 5876,
+    "sha256": "cd5cc2740c527df581686e503d359b024c2df7a1edd62a384de963792624a4d3"
+  },
+  "mnum03": {
+    "voice": 2,
+    "text": "3番。",
+    "group": "mnum",
+    "bytes": 3836,
+    "sha256": "ea30e1cac0798c7f049d33e8fdddda480d2404e75d181fe4cf312b1b9b287e0d"
+  },
+  "knum04": {
+    "voice": 107,
+    "text": "4番です。",
+    "group": "knum",
+    "bytes": 5396,
+    "sha256": "94ba7bcc9e9d71274ff2cae3ca37728ddf52252b9ecd0245c923a4c4be2ec961"
+  },
+  "mnum04": {
+    "voice": 2,
+    "text": "4番。",
+    "group": "mnum",
+    "bytes": 3596,
+    "sha256": "3c8a8230d8eb70349efe66276517baae861e5ce9d54c2244a39bfca4cb45404e"
+  },
+  "knum05": {
+    "voice": 107,
+    "text": "5番です。",
+    "group": "knum",
+    "bytes": 4916,
+    "sha256": "6e95802c3149cd8e2df7fc637bc38b16cbdeb0fb3979fd6d4e90c7b60a5316a2"
+  },
+  "mnum05": {
+    "voice": 2,
+    "text": "5番。",
+    "group": "mnum",
+    "bytes": 3236,
+    "sha256": "42213d4bc56cea3b5c2b27b3b6e2463f4bd70b47e983acc7f97c931510f0f4c0"
+  },
+  "knum06": {
+    "voice": 107,
+    "text": "6番です。",
+    "group": "knum",
+    "bytes": 5636,
+    "sha256": "0fec8c4398367eefa7a3a3a9792a93a59ed6eed9440ecb083f470498c442c9b2"
+  },
+  "mnum06": {
+    "voice": 2,
+    "text": "6番。",
+    "group": "mnum",
+    "bytes": 3716,
+    "sha256": "aa9576944918c8b7c0bde1ca746847124ca083b3990169d51437f72723c18540"
+  },
+  "knum07": {
+    "voice": 107,
+    "text": "7番です。",
+    "group": "knum",
+    "bytes": 5756,
+    "sha256": "72a611351cbaaaac2324d5ad8329aee29e8b745d225c6fd3004773552c20ff2f"
+  },
+  "mnum07": {
+    "voice": 2,
+    "text": "7番。",
+    "group": "mnum",
+    "bytes": 3716,
+    "sha256": "cf784f81ef7ab38c205de12eede114be4526a6d03b97de4b43976f1b917ede18"
+  },
+  "knum08": {
+    "voice": 107,
+    "text": "8番です。",
+    "group": "knum",
+    "bytes": 5876,
+    "sha256": "bf6317a979e9efeff271836ebf0a6e7646c4d9709b91be6c41590586cf08bec1"
+  },
+  "mnum08": {
+    "voice": 2,
+    "text": "8番。",
+    "group": "mnum",
+    "bytes": 3836,
+    "sha256": "5aa8255413feffecf043a9629c465e0f3840934a64d7165ae7077c86bd6c80dc"
+  },
+  "knum09": {
+    "voice": 107,
+    "text": "9番です。",
+    "group": "knum",
+    "bytes": 5516,
+    "sha256": "dc39e8559e617ce33eb73a6fbb4a7fcb4c38ae7860ff2d38d4cbb33b94bb3873"
+  },
+  "mnum09": {
+    "voice": 2,
+    "text": "9番。",
+    "group": "mnum",
+    "bytes": 3836,
+    "sha256": "1204dbee90bea29f8a9408854b4978d756e82df8eae723525694eab83b0b65ba"
+  },
+  "knum10": {
+    "voice": 107,
+    "text": "10番です。",
+    "group": "knum",
+    "bytes": 5756,
+    "sha256": "407031f9d6d475db33b78a20a7a449e8513df4656e44cdc26cddb2cb46688d93"
+  },
+  "mnum10": {
+    "voice": 2,
+    "text": "10番。",
+    "group": "mnum",
+    "bytes": 3716,
+    "sha256": "5ae1f057adfd61a4d8c50fb81c41e771d133092e6e075b8ad24d98f0a8162e24"
+  },
+  "knum11": {
+    "voice": 107,
+    "text": "11番です。",
+    "group": "knum",
+    "bytes": 6956,
+    "sha256": "e59b78e3f6bf2e641948940a70951551d45b0ae0edabd2580ad16e2fd4cd3bf5"
+  },
+  "mnum11": {
+    "voice": 2,
+    "text": "11番。",
+    "group": "mnum",
+    "bytes": 4916,
+    "sha256": "7a0d3e889168b18d9cc6410c4ba73d0ccd6173cb46fc641bebb4a506fb0bec64"
+  },
+  "knum12": {
+    "voice": 107,
+    "text": "12番です。",
+    "group": "knum",
+    "bytes": 6476,
+    "sha256": "f1cbd6c638519387ed8b8ead6fcb5b4af05fd2ad873c0deaad1bacbc1454c2a1"
+  },
+  "mnum12": {
+    "voice": 2,
+    "text": "12番。",
+    "group": "mnum",
+    "bytes": 4316,
+    "sha256": "85451e8d9adbb1ddcc72aa28a608c81aad47aaa2b4aa8170fa4baf808135fb4a"
+  },
+  "knum13": {
+    "voice": 107,
+    "text": "13番です。",
+    "group": "knum",
+    "bytes": 6836,
+    "sha256": "bf9565cebdb0ac7b602518530245abaeea1c5de1f7a651856644e9a9597c3312"
+  },
+  "mnum13": {
+    "voice": 2,
+    "text": "13番。",
+    "group": "mnum",
+    "bytes": 4796,
+    "sha256": "7e814809f50abd652a95c33cfe2d0a681efa18803a8b66e31f8119870c2b7d63"
+  },
+  "knum14": {
+    "voice": 107,
+    "text": "14番です。",
+    "group": "knum",
+    "bytes": 6836,
+    "sha256": "b2fd245854ed669e69a131d8707c24014bb47d4f74d654132a653856ea481f3e"
+  },
+  "mnum14": {
+    "voice": 2,
+    "text": "14番。",
+    "group": "mnum",
+    "bytes": 4796,
+    "sha256": "3a5c7fa6dfd3d9001aaa4ef6a1e0192a2226f8beb9f4a1c2bb427df26cdcb76a"
+  },
+  "knum15": {
+    "voice": 107,
+    "text": "15番です。",
+    "group": "knum",
+    "bytes": 6476,
+    "sha256": "8f0d12f373e6466a52c35a7cef67b429714c6f824abcfa6f58250e5b9d16e8ff"
+  },
+  "mnum15": {
+    "voice": 2,
+    "text": "15番。",
+    "group": "mnum",
+    "bytes": 4316,
+    "sha256": "02e6c2982d924a0c41c56b768f597f8fa444a0ea14d10f39e493bf9bbc14024a"
+  },
+  "knum16": {
+    "voice": 107,
+    "text": "16番です。",
+    "group": "knum",
+    "bytes": 6836,
+    "sha256": "f3cfc30aaf19df04e1a211cd79713de8f7ac2ae156002fc812cdaf189e196c9c"
+  },
+  "mnum16": {
+    "voice": 2,
+    "text": "16番。",
+    "group": "mnum",
+    "bytes": 4676,
+    "sha256": "9b460298d655a606a58658737fc37ea115efee971da0be6495a7dee05698b66d"
+  },
+  "knum17": {
+    "voice": 107,
+    "text": "17番です。",
+    "group": "knum",
+    "bytes": 6956,
+    "sha256": "c3e1f239f6ffee5833a040047c398e73a0e1aa98f5103d00816754525f590758"
+  },
+  "mnum17": {
+    "voice": 2,
+    "text": "17番。",
+    "group": "mnum",
+    "bytes": 4796,
+    "sha256": "e16df1fcf5b29d819dd4d8ba8d399aa2b6cada1067d84d0bfb7a4aa2562583f2"
+  },
+  "knum18": {
+    "voice": 107,
+    "text": "18番です。",
+    "group": "knum",
+    "bytes": 7076,
+    "sha256": "9c2cf32466e773090ac9ea10e151d07bd8c254b4ff9aa840f55e12c2da9cc4ff"
+  },
+  "mnum18": {
+    "voice": 2,
+    "text": "18番。",
+    "group": "mnum",
+    "bytes": 5036,
+    "sha256": "0c59bcd249bc618911ca4f6e295b696b87a940b3bf38fbac891cac68b26ea4df"
+  }
+}
