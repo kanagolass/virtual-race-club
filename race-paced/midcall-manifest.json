@@ -1,0 +1,156 @@
+{
+  "credit": "VOICEVOX:四国めたん",
+  "style_id": 2,
+  "lines": {
+    "Mid-pack-close-01": {
+      "seconds": 3.024,
+      "group": "mid-pack_close",
+      "text": "前の集団、間隔が詰まってきました。"
+    },
+    "Mid-pack-close-02": {
+      "seconds": 2.904,
+      "group": "mid-pack_close",
+      "text": "先頭集団がひとかたまりになってきました。"
+    },
+    "Mid-pack-close-03": {
+      "seconds": 2.664,
+      "group": "mid-pack_close",
+      "text": "前の数頭、距離を詰めてきました。"
+    },
+    "Mid-pack-close-04": {
+      "seconds": 2.808,
+      "group": "mid-pack_close",
+      "text": "前の集団は、差が縮まっています。"
+    },
+    "Mid-pack-close-05": {
+      "seconds": 2.976,
+      "group": "mid-pack_close",
+      "text": "上位勢、間隔が小さくなりました。"
+    },
+    "Mid-pack-close-06": {
+      "seconds": 2.376,
+      "group": "mid-pack_close",
+      "text": "前では数頭が固まってきました。"
+    },
+    "Mid-pack-open-01": {
+      "seconds": 3.12,
+      "group": "mid-pack_open",
+      "text": "前の集団、間隔が広がってきました。"
+    },
+    "Mid-pack-open-02": {
+      "seconds": 2.544,
+      "group": "mid-pack_open",
+      "text": "上位勢に少しずつ差がついてきます。"
+    },
+    "Mid-pack-open-03": {
+      "seconds": 2.352,
+      "group": "mid-pack_open",
+      "text": "前の隊列が縦に伸びてきました。"
+    },
+    "Mid-pack-open-04": {
+      "seconds": 2.952,
+      "group": "mid-pack_open",
+      "text": "前の数頭、間隔が開いてきました。"
+    },
+    "Mid-pack-open-05": {
+      "seconds": 2.568,
+      "group": "mid-pack_open",
+      "text": "上位の並びが縦長になってきました。"
+    },
+    "Mid-pack-open-06": {
+      "seconds": 2.784,
+      "group": "mid-pack_open",
+      "text": "前の集団は、差が広がっています。"
+    },
+    "Mid-second-close-01": {
+      "seconds": 2.616,
+      "group": "mid-second_close",
+      "text": "２番手が先頭との差を詰めてきました。"
+    },
+    "Mid-second-close-02": {
+      "seconds": 2.736,
+      "group": "mid-second_close",
+      "text": "２番手、先頭に近づいてきます。"
+    },
+    "Mid-second-close-03": {
+      "seconds": 2.832,
+      "group": "mid-second_close",
+      "text": "先頭と２番手の間が縮まっています。"
+    },
+    "Mid-second-close-04": {
+      "seconds": 2.28,
+      "group": "mid-second_close",
+      "text": "２番手がじわりと前に迫ります。"
+    },
+    "Mid-second-close-05": {
+      "seconds": 2.4,
+      "group": "mid-second_close",
+      "text": "２番手が前との差を縮めています。"
+    },
+    "Mid-second-close-06": {
+      "seconds": 2.832,
+      "group": "mid-second_close",
+      "text": "先頭を追う２番手、差を詰めました。"
+    },
+    "Mid-lead-open-01": {
+      "seconds": 2.52,
+      "group": "mid-lead_open",
+      "text": "先頭が２番手との差を広げました。"
+    },
+    "Mid-lead-open-02": {
+      "seconds": 3.0,
+      "group": "mid-lead_open",
+      "text": "先頭と２番手、間隔が広がります。"
+    },
+    "Mid-lead-open-03": {
+      "seconds": 2.472,
+      "group": "mid-lead_open",
+      "text": "先頭が少しずつ後ろを離します。"
+    },
+    "Mid-lead-open-04": {
+      "seconds": 2.616,
+      "group": "mid-lead_open",
+      "text": "先頭が２番手を引き離してきました。"
+    },
+    "Mid-lead-open-05": {
+      "seconds": 2.808,
+      "group": "mid-lead_open",
+      "text": "先頭と２番手の差、開いてきました。"
+    },
+    "Mid-lead-open-06": {
+      "seconds": 2.688,
+      "group": "mid-lead_open",
+      "text": "前の一頭が２番手との差を広げます。"
+    },
+    "Mid-same-order-01": {
+      "seconds": 2.688,
+      "group": "mid-same_order",
+      "text": "前の３頭、並びは変わりません。"
+    },
+    "Mid-same-order-02": {
+      "seconds": 3.336,
+      "group": "mid-same_order",
+      "text": "先頭から３番手まで、順番はそのまま。"
+    },
+    "Mid-same-order-03": {
+      "seconds": 2.856,
+      "group": "mid-same_order",
+      "text": "前の３頭は同じ並びで進んでいます。"
+    },
+    "Mid-same-order-04": {
+      "seconds": 2.928,
+      "group": "mid-same_order",
+      "text": "上位３頭、順位は変わっていません。"
+    },
+    "Mid-same-order-05": {
+      "seconds": 2.472,
+      "group": "mid-same_order",
+      "text": "前の３頭は並びを保っています。"
+    },
+    "Mid-same-order-06": {
+      "seconds": 3.504,
+      "group": "mid-same_order",
+      "text": "中盤に入っても、前の３頭は同じ順です。"
+    }
+  }
+}

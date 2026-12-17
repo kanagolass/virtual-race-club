@@ -1,0 +1,6 @@
+Walking horse artwork: Vinish.Dev, Horses (Bay Horse, Arabian Horse, Friesian Horse).
+Source: https://vinish.dev/free-2d-game-assets/horses
+License: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Changes: selected the 8-frame walk loops; cropped, resized and encoded in WebP; the game may tint or darken the art to match its fictional coat presentation, and overlays game saddlecloths.
+Paddock scenery is an original artistic game illustration, not an image or faithful representation of the real venues.

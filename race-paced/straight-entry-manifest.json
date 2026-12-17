@@ -1,0 +1,64 @@
+{
+  "m_straight": [
+    {
+      "id": "m_straight-01",
+      "text": "さあ、最後の直線です！",
+      "seconds": 2.304
+    },
+    {
+      "id": "m_straight-02",
+      "text": "各馬、直線に向きました！",
+      "seconds": 2.28
+    },
+    {
+      "id": "m_straight-03",
+      "text": "最終コーナーを回って、直線です！",
+      "seconds": 2.88
+    },
+    {
+      "id": "m_straight-04",
+      "text": "ここからは最後の直線！",
+      "seconds": 1.872
+    },
+    {
+      "id": "m_straight-05",
+      "text": "直線に出ました！",
+      "seconds": 1.344
+    },
+    {
+      "id": "m_straight-06",
+      "text": "各馬、最後の直線へ！",
+      "seconds": 2.328
+    },
+    {
+      "id": "m_straight-07",
+      "text": "最終コーナーを抜けました！",
+      "seconds": 1.92
+    },
+    {
+      "id": "m_straight-08",
+      "text": "さあ、ゴールへ向かう直線です！",
+      "seconds": 2.448
+    },
+    {
+      "id": "m_straight-09",
+      "text": "コーナーを回り切って、直線勝負！",
+      "seconds": 2.784
+    },
+    {
+      "id": "m_straight-10",
+      "text": "さあ、直線を迎えました！",
+      "seconds": 2.352
+    },
+    {
+      "id": "m_straight-11",
+      "text": "ここからゴールまでは一直線！",
+      "seconds": 2.064
+    },
+    {
+      "id": "m_straight-12",
+      "text": "最後のコーナーを回りました！",
+      "seconds": 2.064
+    }
+  ]
+}

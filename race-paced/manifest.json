@@ -1,0 +1,300 @@
+{
+  "V-start-01": {
+    "group": "start",
+    "seconds": 0.896,
+    "line": "スタートしました！",
+    "voice": 2,
+    "bytes": 5036,
+    "sha256": "992952e3b555a02976c50a23bac3827ce9efbab845ca1bc78abeead6e82659ff"
+  },
+  "V-start-02": {
+    "group": "start",
+    "seconds": 2.581,
+    "line": "ゲートが開きました。各馬が出ていきます！",
+    "voice": 2,
+    "bytes": 13436,
+    "sha256": "8dba0967b34c52cf4d91b30e01ea7fa5862b8cf8d733b68738e8036f6e0405b5"
+  },
+  "V-start-03": {
+    "group": "start",
+    "seconds": 2.336,
+    "line": "各馬、ここからレースが始まりました！",
+    "voice": 2,
+    "bytes": 12236,
+    "sha256": "1ac826765d4a37ae16900e6084d3e26e48e600ce2c5c8b053837d4890da18228"
+  },
+  "V-start-04": {
+    "group": "start",
+    "seconds": 0.683,
+    "line": "発走です！",
+    "voice": 2,
+    "bytes": 3956,
+    "sha256": "40b48be59d100c3106ddcdf8ec5ca30450afe8c8d4a74c4d797f495541dceaf0"
+  },
+  "V-start-05": {
+    "group": "start",
+    "seconds": 1.92,
+    "line": "さあ、スタートが切られました！",
+    "voice": 2,
+    "bytes": 10076,
+    "sha256": "a5abeab794b70a3aad97ae92cafe57fa19b63843fa41527d7249db14559483f2"
+  },
+  "V-start-06": {
+    "group": "start",
+    "seconds": 2.507,
+    "line": "ゲートオープン、レースが始まりました！",
+    "voice": 2,
+    "bytes": 13076,
+    "sha256": "2bb4d9c0f8563961e1e1b3d77368d16ae73b1480c161cb816155168eb698d688"
+  },
+  "V-start-07": {
+    "group": "start",
+    "seconds": 1.909,
+    "line": "各馬、スタートを切りました！",
+    "voice": 2,
+    "bytes": 10076,
+    "sha256": "4b4b032b4c71fe78666ae8d9fe00a09d8a734443611df4ad289fec36bd392c73"
+  },
+  "V-start-08": {
+    "group": "start",
+    "seconds": 3.061,
+    "line": "レースが始まりました。序盤の位置取りに注目です。",
+    "voice": 2,
+    "bytes": 15836,
+    "sha256": "0092233e336a12220fe7245971a02397bb2fe0ef5c05f207c0a015d35d160682"
+  },
+  "V-gstart-01": {
+    "group": "gstart",
+    "seconds": 2.176,
+    "line": "大一番、スタートを切りました！",
+    "voice": 2,
+    "bytes": 11396,
+    "sha256": "034abaf11da76387589c18ab00748feb12db49fe6adededa6ff3d10cd6b7d14c"
+  },
+  "V-gstart-02": {
+    "group": "gstart",
+    "seconds": 1.675,
+    "line": "ジーワンのゲートが開きました！",
+    "voice": 2,
+    "bytes": 8876,
+    "sha256": "e4f73bf7a5c674f2ba4f18631a92602ae33f523d84096fef2a988a42baea70ff"
+  },
+  "V-gstart-03": {
+    "group": "gstart",
+    "seconds": 2.752,
+    "line": "いよいよ発走、各馬がゲートを出ていきます！",
+    "voice": 2,
+    "bytes": 14276,
+    "sha256": "23b47ca423eafa545cf8aef8f16977d0bdefc983a9529820d29cd38f9b655160"
+  },
+  "V-gstart-04": {
+    "group": "gstart",
+    "seconds": 2.197,
+    "line": "さあ、大一番の幕開けです！",
+    "voice": 2,
+    "bytes": 11516,
+    "sha256": "59d864fbda3279f8c212e8f4d847940fc0eea294a71e4730d75a5edb8b07b002"
+  },
+  "V-gstart-05": {
+    "group": "gstart",
+    "seconds": 2.261,
+    "line": "ジーワン、各馬がスタートしました！",
+    "voice": 2,
+    "bytes": 11876,
+    "sha256": "5197ae0325fa941b00a4a523eeba759d665d50b7af351d6ddc5c92d7d6d5a258"
+  },
+  "V-gstart-06": {
+    "group": "gstart",
+    "seconds": 2.773,
+    "line": "大一番が始まりました。まずは位置取りです。",
+    "voice": 2,
+    "bytes": 14396,
+    "sha256": "64feff11357b09b19ab7d0456c7ba55655b473bb54c63ca882974bc66d055d43"
+  },
+  "V-gstart-07": {
+    "group": "gstart",
+    "seconds": 2.368,
+    "line": "ゲートオープン、ジーワンのスタートです！",
+    "voice": 2,
+    "bytes": 12356,
+    "sha256": "4e65ae6a5f305058df0004ac0cc0c3a4c028a537cabdfb0fe78bfe4be54ed8e7"
+  },
+  "V-gstart-08": {
+    "group": "gstart",
+    "seconds": 2.965,
+    "line": "発走です。栄冠をかけたレースが始まりました！",
+    "voice": 2,
+    "bytes": 15356,
+    "sha256": "cd7ed353b83053bf8d915fe4c25d4b53751ffeeb2e275e25e4b901a77d0238e9"
+  },
+  "V-take-01": {
+    "group": "take",
+    "seconds": 1.269,
+    "line": "が先頭に立ちました！",
+    "voice": 2,
+    "bytes": 6836,
+    "sha256": "e7ae48b99f093947aced254af4e69b8d25ae109b6ae295354c1d929079d69c57"
+  },
+  "V-take-02": {
+    "group": "take",
+    "seconds": 0.928,
+    "line": "が前をとらえた！",
+    "voice": 2,
+    "bytes": 5156,
+    "sha256": "93b76f1f6618e3d1212ed4e72831c26c612840646f37bb9f06b831d36232bbbd"
+  },
+  "V-take-03": {
+    "group": "take",
+    "seconds": 1.237,
+    "line": "が先頭を奪います！",
+    "voice": 2,
+    "bytes": 6716,
+    "sha256": "c15ad55202b592a2338484f06e305c2f8d9cad6b323f2f52043a007251878aee"
+  },
+  "V-take-04": {
+    "group": "take",
+    "seconds": 1.365,
+    "line": "が入れ替わって先頭です！",
+    "voice": 2,
+    "bytes": 7316,
+    "sha256": "7011105aff34f9d6da583b742f60b4a0da0b076fe1179669f46735458dfeb59c"
+  },
+  "V-take-05": {
+    "group": "take",
+    "seconds": 1.323,
+    "line": "が一番前に出ました！",
+    "voice": 2,
+    "bytes": 7196,
+    "sha256": "b8071ef204f17e219954df564f591b6d9d5a3ad33c6ab80d71d7f1392ce0d512"
+  },
+  "V-take-06": {
+    "group": "take",
+    "seconds": 1.472,
+    "line": "が先頭に浮上しました！",
+    "voice": 2,
+    "bytes": 7916,
+    "sha256": "14d636197cd70ac93dcaa1ae3675f86fa11a2723c894c0780861f043103b318f"
+  },
+  "V-take-07": {
+    "group": "take",
+    "seconds": 1.877,
+    "line": "がここでレースの先頭に立ちます！",
+    "voice": 2,
+    "bytes": 9956,
+    "sha256": "d59af6ae308fa06897ac25c1319605dda9ef5c3eb043f5101366bda75c74afd2"
+  },
+  "V-take-08": {
+    "group": "take",
+    "seconds": 2.165,
+    "line": "が抜け出して、先頭に替わりました！",
+    "voice": 2,
+    "bytes": 11396,
+    "sha256": "2d18ca20c92ed79823ca98bec78d267104d5b6d1201f3e56ef7e9c69bc595ea3"
+  },
+  "V-close-01": {
+    "group": "close",
+    "seconds": 2.165,
+    "line": "わずかな差で先頭争いが続きます！",
+    "voice": 2,
+    "bytes": 11396,
+    "sha256": "d1b5a1bf420dcac47aae8a4246acba167211557fac81453c3fa18809488e6c22"
+  },
+  "V-close-02": {
+    "group": "close",
+    "seconds": 2.112,
+    "line": "前の二頭、ほとんど差がありません！",
+    "voice": 2,
+    "bytes": 11036,
+    "sha256": "fdb115ecf047e12b908844e430b83127caafe5382e63cef5f26b44b41bc395d2"
+  },
+  "V-close-03": {
+    "group": "close",
+    "seconds": 2.272,
+    "line": "先頭と二番手、これは接戦です！",
+    "voice": 2,
+    "bytes": 11876,
+    "sha256": "b960fda1eb63f3df3bcfc0c2ce5ad32dcc041ac1b4f0aabf2d797fc138c82212"
+  },
+  "V-close-04": {
+    "group": "close",
+    "seconds": 2.421,
+    "line": "前の二頭が、わずかな差で競っています！",
+    "voice": 2,
+    "bytes": 12596,
+    "sha256": "603fda6c1191310cb916b69c8f28e9bb878047ff81ce0777713ca70b2154ecfc"
+  },
+  "V-close-05": {
+    "group": "close",
+    "seconds": 2.336,
+    "line": "先頭争い、ほんのわずかの差です！",
+    "voice": 2,
+    "bytes": 12236,
+    "sha256": "c2563442620c9b75aa57b5437d750829404943ec742cd31309fc0f9b43d28ea2"
+  },
+  "V-close-06": {
+    "group": "close",
+    "seconds": 2.549,
+    "line": "並びかける二番手、先頭に迫ります！",
+    "voice": 2,
+    "bytes": 13316,
+    "sha256": "1d72e80c7839d8a6fe7d03daefe18251e967c540204e3745da660d4548629388"
+  },
+  "V-close-07": {
+    "group": "close",
+    "seconds": 2.528,
+    "line": "ほぼ並んで、前の二頭が競っています！",
+    "voice": 2,
+    "bytes": 13196,
+    "sha256": "5e893c95e7c4ef8ac713fabcea456a2f3e891279bccf13e5cca5b86b2df9fc4c"
+  },
+  "V-close-08": {
+    "group": "close",
+    "seconds": 3.008,
+    "line": "先頭はまだわずかに前。二番手もすぐそこです！",
+    "voice": 2,
+    "bytes": 15596,
+    "sha256": "6e6c538b766504d1b35e72bc3b219b5a3f6cc0b479382b56964b03683d0bada2"
+  },
+  "early": {
+    "voice": 2,
+    "line": "現在の先頭は、",
+    "bytes": 7196,
+    "sha256": "242d898a8f712139edef41db1b240d528842c2645dded45cb0feb5b76c715367",
+    "seconds": 1.344
+  },
+  "mid": {
+    "voice": 2,
+    "line": "レース中盤。先頭は、",
+    "bytes": 11036,
+    "sha256": "06edb47e4ee321c7c95e88a5cc4f471ef0b2adb2078ced5f51bb804a6fa91fd8",
+    "seconds": 2.091
+  },
+  "straight": {
+    "voice": 2,
+    "line": "最後の直線に入りました！",
+    "bytes": 9956,
+    "sha256": "c41b3f94671807a77b635d6923e81e41232d970ff91ddc902d81d72031b683b1",
+    "seconds": 1.888
+  },
+  "photo": {
+    "voice": 2,
+    "line": "写真判定です。着順の確定をお待ちください。",
+    "bytes": 18356,
+    "sha256": "1be1f6be6f571c0656d64f74b72fa9f19172c9fa72cf2a1332fb3dad02308d17",
+    "seconds": 3.573
+  },
+  "confirmed": {
+    "voice": 2,
+    "line": "着順が確定しました。一着は、",
+    "bytes": 13796,
+    "sha256": "f48f94d1aeddc077afdff43ea36a45cb1ce13f828aabe03b81518de2aab2c65f",
+    "seconds": 2.656
+  },
+  "end": {
+    "voice": 2,
+    "line": "です。",
+    "bytes": 2396,
+    "sha256": "bd38d2e511eb40492612ffdad5807427ca2c1722d116c1df5b2d16275eb0b381",
+    "seconds": 0.363
+  }
+}

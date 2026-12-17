@@ -1,0 +1,200 @@
+{
+  "call": {
+    "line": "着順が確定しました。一着は、",
+    "voice": 2,
+    "bytes": 13556,
+    "sha256": "97c289f87bb6e2944f442170b1d89aa0da3627aaf7204bfc89f6840354bd92ca"
+  },
+  "ask": {
+    "line": "です。かなさん、振り返ってどうでしたか？",
+    "voice": 2,
+    "bytes": 17036,
+    "sha256": "ce7a6d970553ea310d6763630c4b1254f7f6d1dba501a3651fe1a1e27eabf65f"
+  },
+  "late": {
+    "line": "終盤の計測では、まだ先頭ではありませんでした。ゴールまでに前をとらえましたね。",
+    "voice": 107,
+    "bytes": 33116,
+    "sha256": "2e1981acff6d60b253ae07ac979ba5a6a0a1f63e03a008306d4908b53d4d94af"
+  },
+  "held": {
+    "line": "序盤と終盤の計測では、どちらも先頭でした。そのまま一着でゴールしたのが印象に残りました。",
+    "voice": 107,
+    "bytes": 38636,
+    "sha256": "bbb381735a37b5768c194a98e6b27dca0d564268e3a537467a5c3fd18482893c"
+  },
+  "rose": {
+    "line": "序盤は先頭ではありませんでしたが、終盤の計測では先頭。その位置から一着でゴールしましたね。",
+    "voice": 107,
+    "bytes": 38876,
+    "sha256": "0d264a6f6187cc47ccab54146dac9261a345cca239d547152a66c95ab543c690"
+  },
+  "front": {
+    "line": "終盤の計測ではすでに先頭で、そのまま一着。最後も順位を落としませんでしたね。",
+    "voice": 107,
+    "bytes": 34556,
+    "sha256": "50a528d66e94aa57f5490f89e4ef7f7b28ba0b603a4999317ee86101b9231dc2"
+  },
+  "none": {
+    "line": "今回は位置取りの記録がないので、どこで差がついたかまでは分かりません。",
+    "voice": 107,
+    "bytes": 26396,
+    "sha256": "2fc00938d526c43736d9096360b75ba434ca13bf7a4a482c645c3e93522aca02"
+  },
+  "n1": {
+    "line": "1番",
+    "voice": 2,
+    "bytes": 3476,
+    "sha256": "093c7a4a222a0428808b796349d9b052f40f8b87800de42edd38b562474e2cee"
+  },
+  "n2": {
+    "line": "2番",
+    "voice": 2,
+    "bytes": 2876,
+    "sha256": "b5361cbe9a81c3449f0a8b69399cb3d42420faf23b4ad0fda754f774617fc17a"
+  },
+  "n3": {
+    "line": "3番",
+    "voice": 2,
+    "bytes": 3356,
+    "sha256": "e9fffffe76c7d0f3cb3442ca5ff4d602257bfa9c5b01ce63069ec35ef5bd804f"
+  },
+  "n4": {
+    "line": "4番",
+    "voice": 2,
+    "bytes": 3116,
+    "sha256": "580a0956fd98cc19f93d88573f847e720114638e02db6b2feaf4c47beffc4c7b"
+  },
+  "n5": {
+    "line": "5番",
+    "voice": 2,
+    "bytes": 2876,
+    "sha256": "d5d787069909f384068eb6bb9c02c9dbd953f2698e1a98507ab6f88209bdd26f"
+  },
+  "n6": {
+    "line": "6番",
+    "voice": 2,
+    "bytes": 3236,
+    "sha256": "6209a161166342db45ea14121b8d26a358bc241404a1bcadbff48a1877a952f1"
+  },
+  "n7": {
+    "line": "7番",
+    "voice": 2,
+    "bytes": 3356,
+    "sha256": "771931119fbd93358fe245a758690eb5211d142eecc13cc10c4765a10184646b"
+  },
+  "n8": {
+    "line": "8番",
+    "voice": 2,
+    "bytes": 3476,
+    "sha256": "95cc826f0cd31a9a3288fb176ffe2d09d7a876b36cbfcb3486f2082f1b42de08"
+  },
+  "n9": {
+    "line": "9番",
+    "voice": 2,
+    "bytes": 3476,
+    "sha256": "76f46518649cb306cce110120f6b3045cfed4bc21217bf8b0615cf0c7626966f"
+  },
+  "n10": {
+    "line": "10番",
+    "voice": 2,
+    "bytes": 3356,
+    "sha256": "d756b035f598cbb57b96a079c229930326af2f82bb1c839a1808a6dd688957a8"
+  },
+  "n11": {
+    "line": "11番",
+    "voice": 2,
+    "bytes": 4796,
+    "sha256": "b2ff177993546ff872a47e59cc9ae3a6462c8d272542bd26a87b6268cf8ae914"
+  },
+  "n12": {
+    "line": "12番",
+    "voice": 2,
+    "bytes": 3956,
+    "sha256": "ab2399d6b189bd0b8f6b7ca52c23f779d3bf754613216ec449f071d81b7b97e9"
+  },
+  "n13": {
+    "line": "13番",
+    "voice": 2,
+    "bytes": 4436,
+    "sha256": "9b554ec8ba777fc5d499f6a2063aca6e89f8ff6d29d8c3ce20b8dafebb5e3ed1"
+  },
+  "n14": {
+    "line": "14番",
+    "voice": 2,
+    "bytes": 4436,
+    "sha256": "b9e2d7e66a0c5eb21672f265bdad9d8dd8aa002d857905bc81d6216f997ba41d"
+  },
+  "n15": {
+    "line": "15番",
+    "voice": 2,
+    "bytes": 4076,
+    "sha256": "8fb6b44c14b3e6df85db4933d321ca7202255a4e564ce907348acd8c33b9d470"
+  },
+  "n16": {
+    "line": "16番",
+    "voice": 2,
+    "bytes": 4316,
+    "sha256": "3239b325a51ed85548ac86742782ba902f566bc1b453926d026cc13cfed7c4a7"
+  },
+  "n17": {
+    "line": "17番",
+    "voice": 2,
+    "bytes": 4436,
+    "sha256": "4c8661cefc5dff2a3b443cfb953aba961775e5655c8b15fb147369e2bc8cb42a"
+  },
+  "n18": {
+    "line": "18番",
+    "voice": 2,
+    "bytes": 4796,
+    "sha256": "6d77e67d05c581710daf9eb626dbbbf87a87688fac8cb50d2adf35a49f582008"
+  },
+  "review_hana": {
+    "line": "一着と二着は、写真判定でハナ差でした。最後までわずかな差でしたね。",
+    "voice": 107,
+    "bytes": 28676,
+    "sha256": "7349c844e8d8127e74183f9910ac79e3a7f780dcd9a007fd4127db2f5545e321"
+  },
+  "review_atama": {
+    "line": "一着と二着は、写真判定でアタマ差。接戦でしたね。",
+    "voice": 107,
+    "bytes": 23516,
+    "sha256": "c402e3bab9e1323cd16fce2070d7b105d9fca8ab45070419f683cfa5f70b631a"
+  },
+  "review_kubi": {
+    "line": "一着と二着は、写真判定でクビ差でした。ゴールは僅差でしたね。",
+    "voice": 107,
+    "bytes": 26876,
+    "sha256": "d5e0a1ba7aac4d8db3fb9c9f2d7e0f16565c34b20f2ff76ae22458ba8c2639ef"
+  },
+  "review_late": {
+    "line": "終盤の計測ではまだ先頭ではなく、ゴールで一着。終盤から着順を上げましたね。",
+    "voice": 107,
+    "bytes": 33716,
+    "sha256": "b5809d73e74f75db5d24f0bdecc8bdfa9d693e79311b0ab6a33bd6af22155bb3"
+  },
+  "review_held": {
+    "line": "序盤と終盤、どちらの計測でも先頭でした。ゴールの着順も一着です。",
+    "voice": 107,
+    "bytes": 29156,
+    "sha256": "403f1d2c8537a45c2e017921987be5648a16402963f754a063da23a23ce63240"
+  },
+  "review_rose": {
+    "line": "序盤の計測では先頭ではありませんでしたが、終盤では先頭。そのレースを一着で終えました。",
+    "voice": 107,
+    "bytes": 35276,
+    "sha256": "d498bbb3807d5be8094e42d035b98db956db9f4339b8367b7aa99611cc6164b1"
+  },
+  "review_front": {
+    "line": "終盤の計測では先頭で、ゴールは一着です。早い段階の位置は確認できません。",
+    "voice": 107,
+    "bytes": 33596,
+    "sha256": "918e2e5e1580ce3f4ac107f0f343f75453283d7a8bc3a96d510c7d7b61ef1a28"
+  },
+  "review_none": {
+    "line": "位置取りの記録が足りないので、着順が動いた場面は絞れません。",
+    "voice": 107,
+    "bytes": 23996,
+    "sha256": "3d4acae8bf4370a0fea7e5ea70b16e67c7f7bdb138ef9b8e7808f689a7323fc6"
+  }
+}
