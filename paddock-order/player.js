@@ -3,9 +3,9 @@
  const root=new URL('../paddock-visual/',document.currentScript.src);
  const colors={
   '鹿毛':['bay','#865033',0,''], '栗毛':['bay','#ad6541',1,'brightness(1.16) saturate(1.12)'],
-  '芦毛':['arabian','#b1afaa',3,'brightness(.84)'], '黒鹿毛':['friesian','#43372f',2,'sepia(.18)'],
-  '青鹿毛':['friesian','#383333',2,''], '青毛':['friesian','#292d32',2,'brightness(.85)'],
-  '白毛':['arabian','#dad7d0',3,''], '栃栗毛':['bay','#70412e',0,'brightness(.84)'],
+  '芦毛':['arabian','#93989e',3,'grayscale(1) sepia(.14) hue-rotate(162deg) contrast(.94) brightness(.73)'], '黒鹿毛':['friesian','#614536',2,'grayscale(1) sepia(.74) saturate(1.6) brightness(1.42)'],
+  '青鹿毛':['friesian','#485360',2,'grayscale(1) sepia(.38) saturate(1.32) hue-rotate(170deg) brightness(1.17)'], '青毛':['friesian','#252629',2,'grayscale(1) contrast(1.12) brightness(.82)'],
+  '白毛':['arabian','#f0eee8',3,'grayscale(.68) contrast(.92) brightness(1.10)'], '栃栗毛':['bay','#70412e',0,'brightness(.84)'],
   '毛色未設定':['friesian','#4d4d50',2,'grayscale(1) brightness(1.14)']
  };
  const fallback='毛色未設定';
