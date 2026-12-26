@@ -5,37 +5,46 @@
 })(typeof window!=='undefined'?window:null,function(){
  'use strict';
  const margins={ハナ:'review_hana',アタマ:'review_atama',クビ:'review_kubi'};
+ function verifiedRanks188(report){
+  const ranks=report?.ranks,n=ranks?.length;
+  if(!Array.isArray(ranks)||n<1||n>18||ranks.some(x=>!Number.isInteger(x?.n)||x.n<1||x.n>18||
+      !Number.isInteger(x.rank)||x.rank<1||x.rank>n||typeof x.name!=='string'||!x.name.trim())||
+      new Set(ranks.map(x=>x.n)).size!==n||new Set(ranks.map(x=>x.rank)).size!==n||
+      ranks.some(x=>x.dnf||x.scratched||x.retired||x.n===report.fallA9?.n))return null;
+  return ranks;
+ }
+ function matchedSnapshot188(ranks,points,t){
+  if(!ranks||!Array.isArray(points))return null;
+  const found=points.filter(x=>x?.t===t),rows=found.length===1?found[0].ranks:null;
+  const field=new Set(ranks.map(x=>x.n));
+  // Do not infer positions across changed fields, e.g. before and after
+  // a retirement, or from duplicated/incomplete measurement records.
+  return Array.isArray(rows)&&rows.length===field.size&&new Set(rows).size===field.size&&rows.every(x=>field.has(x))?rows:null;
+ }
  function review(report,points){
-  const first=report?.ranks?.filter(x=>x?.rank===1&&Number.isInteger(x.n)&&x.n>=1&&x.n<=18&&typeof x.name==='string'&&x.name);
-  if(first?.length!==1)return null;
-  const win=first[0],second=report.ranks.find(x=>x.rank===2);
-  const near=report.close177?.find(x=>x.rank===2);
+  const ranks=verifiedRanks188(report);
+  if(!ranks)return null;
+  const win=ranks.find(x=>x.rank===1),second=ranks.find(x=>x.rank===2);
+  const matches=Array.isArray(report.close177)?report.close177.filter(x=>x?.rank===2):[];
+  const near=matches.length===1?matches[0]:null;
   const photo=Array.isArray(report.photo178)?report.photo178:[];
-  const firstDistance=photo.find(x=>x.n===win.n)?.distance,secondDistance=photo.find(x=>x.n===second?.n)?.distance;
+  const distance188=horse=>{const rows=horse?photo.filter(x=>x?.n===horse.n):[];return rows.length===1&&rows[0].name===horse.name&&Number.isFinite(rows[0].distance)&&rows[0].distance>=0?rows[0].distance:null;};
+  const firstDistance=distance188(win),secondDistance=distance188(second);
   const gap=Number.isFinite(firstDistance)&&Number.isFinite(secondDistance)?secondDistance-firstDistance:Infinity;
   const observed=gap>=0&&gap<.65?(gap<.18?'ハナ':gap<.35?'アタマ':'クビ'):null;
-  const rankAt=t=>{const p=points?.find(x=>x.t===t)?.ranks;return Array.isArray(p)&&p.filter(n=>n===win.n).length===1?p.indexOf(win.n)+1:null;};
+  const rankAt=t=>{const p=matchedSnapshot188(ranks,points,t);return p?p.indexOf(win.n)+1:null;};
   const early=rankAt(.25),late=rankAt(.9);
   const data=[early!==null?'序盤の計測 '+early+'番手':null,late!==null?'終盤の計測 '+late+'番手':null,'確定 1着'].filter(Boolean).join(' → ');
   if(second&&observed===near?.margin&&Object.hasOwn(margins,observed))return {win,key:margins[near.margin],data:'確定した1着・2着の差：'+near.margin+'差',early,late};
   const key=late===null?'review_none':late>1?'review_late':early===null?'review_front':early===1?'review_held':'review_rose';
   return {win,key,data,early,late};
  }
- function otherReview(report,points){
-  const ranks=report?.ranks;
-  const n=ranks?.length;
-  if(!Array.isArray(ranks)||n<3||n>18||ranks.some(x=>!Number.isInteger(x?.n)||x.n<1||x.n>18||
-      !Number.isInteger(x.rank)||x.rank<1||x.rank>n||typeof x.name!=='string'||!x.name.trim())||
-      new Set(ranks.map(x=>x.n)).size!==n||new Set(ranks.map(x=>x.rank)).size!==n)return null;
-  if(!Array.isArray(points))return null;
-  const field=new Set(ranks.map(x=>x.n));
-  const at=t=>{
-   const found=points.filter(x=>x?.t===t);
-   const order=found.length===1?found[0].ranks:null;
-   return Array.isArray(order)&&order.length===n&&new Set(order).size===n&&order.every(x=>field.has(x))?order:null;
-  };
+ function otherReviews188(report,points){
+  const ranks=verifiedRanks188(report),n=ranks?.length;
+  if(!ranks||n<3||!Array.isArray(points))return [];
+  const at=t=>matchedSnapshot188(ranks,points,t);
   const middle=at(.5),bend=at(.75),late=at(.9);
-  if(!late)return null;
+  if(!late)return [];
   const candidates=ranks.filter(x=>x.rank>=2&&x.rank<=Math.min(n,5)).map(horse=>({
    horse,mid:middle?middle.indexOf(horse.n)+1:null,bend:bend?bend.indexOf(horse.n)+1:null,last:late.indexOf(horse.n)+1
   }));
@@ -44,15 +53,23 @@
   const hold=candidates.find(x=>x.horse.rank===2&&x.mid!==null&&x.bend!==null&&x.mid<=2&&x.bend<=2&&x.last<=2);
   const midMoves=candidates.filter(x=>x.mid!==null&&x.mid-x.last>=3&&x.horse.rank<=x.last+1)
    .sort((a,b)=>(b.mid-b.last)-(a.mid-a.last)||a.horse.rank-b.horse.rank);
-  const x=lateMoves[0]||hold||midMoves[0];
-  if(!x)return null;
-  const kind=lateMoves.length?'late':hold?'hold':'move';
-  const data=[x.mid!==null?'中盤の計測 '+x.mid+'番手':'',x.bend!==null?'終盤手前の計測 '+x.bend+'番手':'',
-   '終盤の計測 '+x.last+'番手','確定 '+x.horse.rank+'着'].filter(Boolean).join(' → ');
   const finalOrder=ranks.slice().sort((a,b)=>a.rank-b.rank).map(row=>row.n);
   const fieldChanged=[middle,bend,late].filter(Boolean).some(order=>order.some((id,i)=>id!==finalOrder[i]));
-  return {...x,kind,data,fieldChanged};
+  const result=[],seen=new Set();
+  const add=(x,kind)=>{
+   if(!x||seen.has(x.horse.n)||result.length>=3)return;
+   seen.add(x.horse.n);
+   const data=[x.mid!==null?'中盤の計測 '+x.mid+'番手':'',x.bend!==null?'終盤手前の計測 '+x.bend+'番手':'','終盤の計測 '+x.last+'番手','確定 '+x.horse.rank+'着'].filter(Boolean).join(' → ');
+   result.push({...x,kind,data,fieldChanged});
+  };
+  // Cover distinct race stories first; fill the remaining slots with different
+  // horses if two made comparable moves. Do not invent a story to fill a slot.
+  add(lateMoves[0],'late');add(hold,'hold');add(midMoves.find(x=>!seen.has(x.horse.n)),'move');
+  for(const x of lateMoves)add(x,'late');
+  for(const x of midMoves)add(x,'move');
+  return result;
  }
+ function otherReview(report,points){return otherReviews188(report,points)[0]||null;}
  const tags=Object.freeze({review_hana:'photo',review_atama:'photo',review_kubi:'photo',review_late:'late',review_held:'held',review_rose:'rose',review_front:'front',review_none:'none'});
  function tonePlanner(bank,storage,random=Math.random){
   const stateKey='vrc.recap.variety.1';let count=0,seen={},used=[];
@@ -131,7 +148,7 @@
   function nameAudio(h){
    const names=root.VRCPaddockIdCatalog?.names||{}, clips=root.VRCPaddockIdCatalog?.clips;
    const key=Object.hasOwn(names,h.name)?names[h.name]:null;
-   return key&&Array.isArray(clips)&&clips.includes(key)?new URL('../paddock-id/clips/'+key+'.mp3',assetRoot).href:url('n'+h.n);
+   return key&&Array.isArray(clips)&&clips.includes(key)?(root.VRCPaddockIdCatalog?.embedded70?.[key]||new URL('../paddock-id/clips/'+key+'.mp3',assetRoot).href):url('n'+h.n);
   }
   function end(message=''){
    const old=job;job=null;
@@ -222,13 +239,15 @@
     ];
    });
    deck.append(header,button,status,details);
-   const extra=otherReview(finalized,highlights143);
-   if(extra&&otherBank.m_lead?.length&&otherBank['m_'+extra.kind]?.length&&otherBank['k_'+extra.kind]?.length){
+   const extras=otherReviews188(finalized,highlights143).filter(extra=>otherBank.m_lead?.length&&otherBank['m_'+extra.kind]?.length&&otherBank['k_'+extra.kind]?.length);
+   let otherRevision188=0;
+   for(const [i188,extra] of extras.entries()){
     const other=create('button'),subtitles=create('details'),subTitle=create('summary'),introText=create('p'),questionText=create('p'),answerText=create('p'),numbers=create('p');
-    const title='ほかの馬の振り返りを聴く';
-    other.type='button';other.textContent=title;other.id='vrc-recap-other1';other.dataset.otherKind=extra.kind;other.setAttribute('aria-pressed','false');
-    subTitle.textContent='ほかの馬の振り返りの字幕';
-    subtitles.id='vrc-recap-other-text1';
+    const label188={late:'ゴール前に順位上昇',hold:'前で粘った2着馬',move:'道中に順位上昇'}[extra.kind];
+    const title='ほかの馬の振り返りを聴く｜'+extra.horse.n+'番 '+extra.horse.name+'（'+label188+'）';
+    other.type='button';other.textContent=title;other.id='vrc-recap-other'+(i188+1);other.dataset.otherKind=extra.kind;other.dataset.otherHorse188=String(extra.horse.n);other.style.cssText='text-align:start;min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere';other.setAttribute('aria-pressed','false');
+    subTitle.textContent=extra.horse.n+'番 '+extra.horse.name+'の振り返りの字幕';
+    subtitles.id='vrc-recap-other-text'+(i188+1);
     other.setAttribute('aria-controls',subtitles.id);
     const {horse,kind}=extra, clipNames=root.VRCPaddockIdCatalog?.names||{}, clipSet=root.VRCPaddockIdCatalog?.clips||[];
     const spokenName=Object.hasOwn(clipNames,horse.name)&&clipSet.includes(clipNames[horse.name])?horse.name:horse.n+'番';
@@ -242,13 +261,13 @@
      questionText.textContent='四国めたん：'+x.question.line;
      answerText.textContent='かな：'+x.answer.line;
     };
-    let preview=choose();
+    let preview=choose(),previewRevision188=otherRevision188;
     format(preview);numbers.textContent=horse.n+'番 '+horse.name+' ｜ '+extra.data;
     subtitles.append(subTitle,introText,questionText,answerText,numbers);
     const mp3=(item,slot)=>({url:new URL('../recap-others/clips/'+item.key+'.mp3',singleRoot).href,played:()=>voices.remember(slot,item)});
     other.onclick=()=>run(()=>{
-     const x=preview||choose();preview=null;format(x);
-     return [mp3(x.lead,'other:intro'),nameAudio(horse),mp3(x.question,'other:m:'+kind),mp3(x.answer,'other:k:'+kind)];
+     const x=preview&&previewRevision188===otherRevision188?preview:choose();preview=null;format(x);
+     return [{...mp3(x.lead,'other:intro'),played:()=>{voices.remember('other:intro',x.lead);otherRevision188++;}},nameAudio(horse),mp3(x.question,'other:m:'+kind),mp3(x.answer,'other:k:'+kind)];
     },other,subtitles,title);
     deck.append(other,subtitles);
    }
@@ -266,5 +285,5 @@
   new MutationObserver(refresh).observe(host,{childList:true});
   refresh();
  }
- return {review,otherReview,tonePlanner,install};
+ return {review,otherReview,otherReviews188,verifiedRanks188,matchedSnapshot188,tonePlanner,install};
 });
